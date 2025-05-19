@@ -69,21 +69,7 @@ Oasys should appear with no add-ons. Close Oasys.
 
 **DO NOT** leave the Anaconda Prompt.
 
-## 5) Fix and install Oasys libraries
-
-From the Anaconda prompt execute the following commands in succession:
-
-```
-pip uninstall -y oasys-srwpy
-
-pip install oasys-srwpy --upgrade
-
-pip uninstall -y PyQtWebEngine
-
-pip install PyQtWebEngine==5.14.0
-```
-
-## 6) Create Oasys Icon
+## 5) Create Oasys Icon
 
 This step is optional, but highly recommended. 
 
@@ -110,7 +96,7 @@ Click Finish.
 If you want, an icon is provided in the installation script folder and you can use it for the newly made shortcut.
 
 
-## 7) Install Oasys Add-Ons
+## 6) Install Oasys Add-Ons
 
 Double click the Oasys shortcut in the desktop and click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
