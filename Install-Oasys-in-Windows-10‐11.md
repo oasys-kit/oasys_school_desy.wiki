@@ -8,7 +8,7 @@ C:\Users\<user name>\Miniconda3
 
 replacing ```<user name>``` with the name of your current user.
 
-Download the Miniconda 3 installer https://github.com/oasys-esrf-kit/oasys_hercules_2025/raw/refs/heads/main/windows_install_oasys/Miniconda3-py38_4.9.2-Windows-x86_64.exe . Run the executable and
+Download the [Miniconda 3 installer](https://github.com/oasys-kit/oasys_school_desy/raw/refs/heads/main/_windows/Miniconda3-py38_4.9.2-Windows-x86_64.exe). Run the executable and
 - install Miniconda 3 with destination folder your home folder: 
 
 ```
@@ -21,7 +21,7 @@ C:\Users\<user name>\Miniconda3
 
 This step was giving problems in the automatic installation. To overcome this problem do the following:
 
-- Download the xraylib conda package from https://github.com/oasys-esrf-kit/oasys_hercules_2025/raw/refs/heads/main/windows_install_oasys/xraylib-4.1.2-py38h5d928e2_1.tar.bz2 .
+- Download the [xraylib conda package](https://github.com/oasys-kit/oasys_school_desy/raw/refs/heads/main/_windows/xraylib-4.1.2-py38h5d928e2_1.tar.bz2).
 - Move the downloaded file to the home directory C:\Users\<user name>\
 
 ## 3) Install packages
