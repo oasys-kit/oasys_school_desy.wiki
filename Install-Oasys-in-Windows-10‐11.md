@@ -127,5 +127,6 @@ High DPI displays may cause some problem to run Oasys. The solution is to overri
 3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
 4. Click Ok and then Ok or Apply.
 
-[[images/windows_high_dpi.png]]
+
+![windows_high_dpi](https://github.com/user-attachments/assets/f54a8b75-b31a-4e62-925b-e7f28fc417be)
 
