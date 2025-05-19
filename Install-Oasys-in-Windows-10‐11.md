@@ -100,7 +100,7 @@ If you want, an icon is provided in the installation script folder and you can u
 
 Double click the Oasys shortcut in the desktop and click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
-[[images/welcome2.png]]
+![welcome2](https://github.com/user-attachments/assets/5a499e83-eb4e-47a5-b1db-a8a160906544)
 
 
 ## Known Issues
